@@ -1,1 +1,1 @@
-![DBSchema](/Users/songhyeonju/Desktop)
+![DBSchema](/Users/songhyeonju/Desktop/db schema.png)
