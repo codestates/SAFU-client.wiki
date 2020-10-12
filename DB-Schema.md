@@ -1,1 +1,0 @@
-![DB Schema](/Users/songhyeonju/Desktop)
