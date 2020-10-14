@@ -32,7 +32,7 @@ ex) sprint-1/issue-1
     >   
     > fix/#1/babel 에러 수정
     >   
-    > release/<1_1_0>/연습용 이슈 배포
+    > release/1_1_0/연습용 이슈 배포
 
  
 #### 3️⃣　PR Form
