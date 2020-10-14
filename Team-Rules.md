@@ -22,12 +22,12 @@ ex) sprint-1/issue-1
       - 참고2: https://hyeran-story.tistory.com/99
 
 #### 2️⃣　Branch Making Rule(참고자료 반영안)
-1. Feature : **feature/#issue number/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능
+1. Feature : **feature/#issue number/issue title**　 ➡️　하위에는 픽스 브랜치만 생성 가능
 2. Fix : **fix/#issue number/내용**　 ➡️　버그 수정 후 해당 상위 브랜치에 병합
 3. Release : **release/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능   
 4. Sample_branch making
 
-    > feature/#1/이슈 작성 연습  
+    > feature/#1/issue practice  
     >   
     > fix/#1/babel 에러 수정
     >   
