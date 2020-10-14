@@ -7,11 +7,11 @@
    
 ### Team rules 📝 
 #### 1️⃣　Commit Message Rule
-1. Title : **#issue number / :art:(client) or :bulb: (server) / 이슈명 / commit 제목(완료한 기능에 대해 자세하게)**   
+1. Title : **#issue number/:art:(client) or :bulb: (server)/이슈명/commit 제목(완료한 기능에 대해 자세하게)**   
 2. Body : **완료한 job + if 에러 발생 시 에러 내용(없으면 작성하지 않습니다)**   
 3. Sample_commit message
 
-    > #1 / :art: / issue practice / 이슈 작성 연습  
+    > #1/:art:/issue practice/이슈 작성 연습  
     >   
     > job 1 - 이슈 작성 완료  
  
@@ -22,25 +22,25 @@ ex) sprint-1/issue-1
       - 참고2: https://hyeran-story.tistory.com/99
 
 #### 2️⃣　Branch Making Rule(참고자료 반영안)
-1. Feature : **feature / #issue number / 내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능
-2. Fix : **fix / #issue number / 내용**　 ➡️　버그 수정 후 해당 상위 브랜치에 병합
-3. Release : **release / &lt;version number&gt; / 내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능   
-    3-1. version number : 1.1.0(releaseNum.featureNum.fixNum)
+1. Feature : **feature/#issue number/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능
+2. Fix : **fix/#issue number/내용**　 ➡️　버그 수정 후 해당 상위 브랜치에 병합
+3. Release : **release/version number/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능   
+    3-1. version number : 1_1_0(releaseNum.featureNum.fixNum)
 4. Sample_branch making
 
-    > feature / #1 / 이슈 작성 연습  
+    > feature/#1/이슈 작성 연습  
     >   
-    > fix / #1 / babel 에러 수정
+    > fix/#1/babel 에러 수정
     >   
-    > release / <1.1.0> / 연습용 이슈 배포
+    > release/<1_1_0>/연습용 이슈 배포
 
  
 #### 3️⃣　PR Form
-1. Title : **[Client or Server] / #issue number / 내용**   
-2. Body : **내용 / 논의사항**   
+1. Title : **[Client or Server]/#issue number/내용**   
+2. Body : **내용/논의사항**   
 3. Sample_commit message
 
-    > [Client] / #1 / 연습용 이슈 작성  
+    > [Client]/#1/연습용 이슈 작성  
     >   
     > job 1 - 이슈 작성 완료  
 
