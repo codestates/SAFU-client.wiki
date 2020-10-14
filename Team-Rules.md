@@ -24,15 +24,14 @@ ex) sprint-1/issue-1
 #### 2️⃣　Branch Making Rule(참고자료 반영안)
 1. Feature : **feature/#issue number/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능
 2. Fix : **fix/#issue number/내용**　 ➡️　버그 수정 후 해당 상위 브랜치에 병합
-3. Release : **release/version number/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능   
-    3-1. version number : 1_1_0(releaseNum.featureNum.fixNum)
+3. Release : **release/내용**　 ➡️　하위에는 픽스 브랜치만 생성 가능   
 4. Sample_branch making
 
     > feature/#1/이슈 작성 연습  
     >   
     > fix/#1/babel 에러 수정
     >   
-    > release/1_1_0/연습용 이슈 배포
+    > release/연습용 이슈 배포
 
  
 #### 3️⃣　PR Form
