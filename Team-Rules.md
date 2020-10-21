@@ -73,3 +73,7 @@ ex) sprint-1/issue-1
    5.  버전관리
     * Node v
     * NPM v
+
+### 7. Slack 시간
+    1. 6PM - 12AM
+
