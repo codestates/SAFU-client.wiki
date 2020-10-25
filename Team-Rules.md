@@ -70,6 +70,36 @@ ex) sprint-1/issue-1
    3.  디자인 패턴 : MVC 패턴
    4.  lint : eslint
    -> prettier 기준 / formatOnSave : true로 설정하기
+    prettier 설정(setting.json)
+
+ ```
+    {
+  "terminal.integrated.inheritEnv": false,
+  "workbench.activityBar.visible": true,
+  "workbench.preferredDarkColorTheme": "Default High Contrast",
+  "workbench.colorTheme": "Material Theme Darker High Contrast",
+  "prettier.singleQuote": true, // 따옴표 고정
+  "prettier.semi": true, // 코드 끝에 ; 설정
+  "prettier.useTabs": false, // Tap 사용여부
+  "prettier.tabWidth": 2, // Tap 크기
+  "prettier.trailingComma": "all", // 객체 끝 부분에도 Comma 추가
+  "prettier.printWidth": 100,
+  "window.zoomLevel": -1,
+  "editor.formatOnSave": true,
+  "launch": {
+    "prettier.printWidth": 100
+  }, // 줄 당 max length
+  "editor.tokenColorCustomizations": {
+    "comments": "#ffc2c2"
+  },
+  "editor.tabSize": 2,
+  "javascript.preferences.quoteStyle": "single",
+  "typescript.preferences.quoteStyle": "single",
+  "editor.codeActionsOnSave": null
+}
+```
+
+
    5.  버전관리
     * Node v
     * NPM v
