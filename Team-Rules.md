@@ -93,9 +93,5 @@ ex) sprint-1/issue-1
 ```
 
 
-   5.  버전관리
-    * Node v
-    * NPM v
-
 
 
