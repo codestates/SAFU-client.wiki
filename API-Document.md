@@ -1,4 +1,4 @@
-### `POST` POST reviews
+### `POST` Post Reviews
 > client에서 요청하는 bootcampList의 bootcamp_id에 해당하는 리뷰 중 active:true인 리뷰들을 보내준다. 
 > sesssion을 확인하여 로그인 한 유저는 {isLogin:true} 정보를 함께 보내준다. 
 
@@ -52,3 +52,116 @@ else{
 }
 
 ```
+- 404: Not Found
+{"message":"Error"}
+
+
+***
+
+### `POST` Create Reviews
+> client에서 보내는 리뷰 내용을 reviews 테이블에 INSERT한다.
+`http://localhost:4000/reviews/create`
+📥 Request 
+- Form Data Parameters
+```
+users_id: users_id,
+bootcamp_id: data.dataValues.id,
+githublink: githublink,
+active: true,
+price: price,
+level: level,
+recommend: recommend,
+curriculum: curriculum,
+comment: comment,
+```
+📤 Response
+- 201:OK 
+```
+active: true
+bootcamp_id: 1
+comment: "gg"
+createdAt: "2020-11-03T02:48:03.144Z"
+curriculum: "불만족"
+githublink: "https://github.com/Gracechung-sw"
+id: 8
+level: "쉬움"
+price: "10만원 이하"
+recommend: "비추천"
+updatedAt: "2020-11-03T02:48:03.144Z"
+users_id: 1
+```
+- 401: 
+```
+'unvalid name'
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
+
+### `POST` Create Reviews
+> 
+`http://localhost:4000/reviews/delete`
+📥 Request
+- Body Parameter :  
+```
+
+```
+📤 Response
+
+***
+### `POST` Signup
+`http://localhost:4000/users/signup`
+📥 Request
+```
+useremail: useremail,
+password: password,
+githubId: githubId,
+```
+📤 Response
+- 201: Created
+```
+{
+createdAt: "2020-11-03T03:01:39.973Z"
+email: "jhjyj54142@naver.com"
+githubId: "HJ"
+id: 2
+password: "12345qwerty"
+updatedAt: "2020-11-03T03:01:39.973Z"
+}
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
+### `POST` Check UserId
+> 
+`http://localhost:4000/users/signup/checkId`
+📥 Request
+```
+useremail: e.target.value,
+```
+📤 Response
+```
+- 200:OK
+ if (users테이블의 email 데이터 !== null) {
+          createdAt: "2020-11-02T13:07:51.000Z"
+          email: "jhjyj5414@naver.com"
+          githubId: "Grace"
+          id: 1
+          password: "qwerty12345"
+          updatedAt: "2020-11-02T13:08:49.000Z"
+        } else {
+          null
+        }
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+
