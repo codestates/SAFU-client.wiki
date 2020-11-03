@@ -1,6 +1,6 @@
 - [프로젝트 소개](https://github.com/codestates/SAFU-client)
 - 팀
-   - Worklog
+   - [Worklog](https://github.com/codestates/SAFU-client/wiki/Worklog)
    - [Team Rule](https://github.com/codestates/SAFU-client/wiki/Team-Rules)
 - 기획
    - [Requirements](https://github.com/codestates/SAFU-client/wiki/Requirements)
