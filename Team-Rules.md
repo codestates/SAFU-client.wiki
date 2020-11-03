@@ -1,10 +1,3 @@
----
-### Team role 👷‍♂️ 👷‍♀️ 
-* **Client** : 정현정, 문상현
-* **Server** : 송현주, 박혜인   
-
----     
-   
 ### Team rules 📝 
 #### 1️⃣　Commit Message Rule
 1. Title : **#issue number/:art:(client) or :bulb: (server)/이슈명/commit 제목(완료한 기능에 대해 자세하게)**   
@@ -104,6 +97,5 @@ ex) sprint-1/issue-1
     * Node v
     * NPM v
 
-### 7. Slack 시간
-    1. 6PM - 12AM
+
 
