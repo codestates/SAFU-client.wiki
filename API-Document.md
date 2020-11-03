@@ -353,7 +353,7 @@ else{
 
 ***
 ### `PUT` Edit UserInfo
-> 
+> users 테이블의 email데이터 중 useremail에 해당하는 row의 password, githubId을 수정하고 세션도 삭제하여서 로그인 전으로 돌아가게 한다. 
 
 `http://localhost:4000/users/edit`
 
@@ -364,6 +364,37 @@ password: password,
 githubId: githubId
 ```
 📤 Response
+- 200:OK
+```
+'정보수정 완료'
+```
 - 400: Bad Request
 ```
 'you are currently not logined'
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
+### `DELETE` Delete UserInfo
+> 세션을 확인한 뒤 그에 해당하는 유저의 데이터를 삭제하고 세션도 삭제하여서 로그인 전으로 돌아가게 한다. 
+
+`http://localhost:4000/users/delete`
+
+📥 Request
+```
+```
+📤 Response
+- 200:OK
+```
+session.destroy()
+redirect('/')
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+
