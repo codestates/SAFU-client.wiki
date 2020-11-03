@@ -6,9 +6,9 @@
    - [Requirements](https://github.com/codestates/SAFU-client/wiki/Requirements)
    - [DB schema](https://github.com/codestates/SAFU-client/wiki/DB-schema)
    - [Wireframe](https://github.com/codestates/SAFU-client/wiki/Wireframe)
-   - [FlowChart](https://github.com/codestates/SAFU-client/wiki/Final-App-View)
+   - FlowChart
    - [UI Design](https://github.com/codestates/SAFU-client/wiki/UI-Design)
    - [API Document](https://github.com/codestates/SAFU-client/wiki/API-Document)
-   - Final App View
+   - [Final App View](https://github.com/codestates/SAFU-client/wiki/Final-App-View)
 - [레퍼런스](https://github.com/codestates/SAFU-client/wiki/Reference)
 
