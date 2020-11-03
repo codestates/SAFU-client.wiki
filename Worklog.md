@@ -74,15 +74,28 @@
 <summary>:bulb: 송현주</summary>
 <div markdown="1">
 
- - Position:  
+ - Position: Back
 
  - Contributions 
 
      - Basic 
+       - 전체적인 서버 로직 점검(라우팅 refactoring & 에러 수정)
+       - DB 정리 
+       - 통신 확인 후, 서버 API 코드 수정
 
      - Front 
+       - 소셜 로그인 관련 클라이언트 코드 수정
 
      - Back 
+       - server 및 DB 기본세팅
+       - 메인페이지 API 구현 / 로그인 후 세션 인지하는 메인 페이지 분기하여 구현 완료
+       - 로그인 & 소셜로그인 API 구현
+       - 아이디 찾기 API 구현
+       - 비번 찾은 후 사용자 메일로 전송 API 구현
+       - 새로운 리뷰 작성 API 구현 -> 부트캠프에 대해 중복된 리뷰 작성 방지 위해 코드 수정
+       - 특정 리뷰 수정 및 삭제 API 구현
+       - 배포 후 DB 마이그레이션 정리
+       - EC2 배포 -> RDS 연동 오류 수정
 
 </div>
 </details>
