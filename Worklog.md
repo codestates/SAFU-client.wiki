@@ -46,7 +46,7 @@
 
      - Basic 
        - 아이디어 기획
-       - 전체적인 앱 디자인 및 Figma 작업
+       - 전체적인 웹 디자인 및 Figma 작업
        - README 작성
 
      - Front 
