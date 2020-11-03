@@ -9,6 +9,7 @@
 <summary>:art: 정현정</summary>
 <div markdown="1">
 
+![GitHub message](https://img.shields.io/badge/position-front-yellow)
  - Position: Front 
 
  - Contributions 
@@ -38,6 +39,7 @@
 <summary>:art: 문상현</summary>
 <div markdown="1">
 
+![GitHub message](https://img.shields.io/badge/position-front-yellow)
  - Position: Front 
 
  - Contributions 
@@ -65,6 +67,7 @@
 <summary>:bulb: 박혜인</summary>
 <div markdown="1">
 
+![GitHub message](https://img.shields.io/badge/position-front-green)
  - Position: Back 
 
  - Contributions 
@@ -89,6 +92,7 @@
 <summary>:bulb: 송현주</summary>
 <div markdown="1">
 
+![GitHub message](https://img.shields.io/badge/position-back-green)
  - Position: Back
 
  - Contributions 
