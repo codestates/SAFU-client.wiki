@@ -154,8 +154,8 @@ updatedAt: "2020-11-03T03:01:39.973Z"
 useremail: e.target.value,
 ```
 📤 Response
-```
 - 200:OK
+```
  if (users테이블의 email 데이터 !== null) {
           createdAt: "2020-11-02T13:07:51.000Z"
           email: "jhjyj5414@naver.com"
@@ -197,5 +197,48 @@ password: password
 ```
 
 ***
+### `POST` Logout
+>
 
+`http://localhost:4000/users/logout`
+
+📥 Request
+
+📤 Response
+- 200: OK
+```
+redirect('/');
+```
+- 400: Bad Request
+```
+'you are currently not logined'
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
+### `POST` Find UserId
+>
+
+`http://localhost:4000/users/login/findId`
+
+📥 Request
+```
+githubId: this.githubId,
+```
+📤 Response
+- 200: OK
+```
+useremail
+```
+- 400: Bad Request
+```
+'have to apply github Id'
+```
+- 500: Internal Server Error
+```
+'err'
+```
 
