@@ -38,7 +38,7 @@
 <summary>:art: 문상현</summary>
 <div markdown="1">
 
- - Position:  
+ - Position: Front 
 
  - Contributions 
 
@@ -48,8 +48,15 @@
        - README 작성
 
      - Front 
-
-     - Back 
+        - client 기본 세팅 
+        - 메인화면 컴포넌트 구현
+        - 카드 컴포넌트 구현
+        - 카드리스트 & 카드리스트 엔트리 컴포넌트 구현
+        - 카드 생성 컴포넌트 구현
+        - 카드 수정 컴포넌트 구현
+        - 메뉴 컴포넌트 구현
+        - 전체 CSS 구현
+    - Back
 
 </div>
 </details>
