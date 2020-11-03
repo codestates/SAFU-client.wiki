@@ -57,7 +57,7 @@
 <summary>:bulb: 박혜인</summary>
 <div markdown="1">
 
- - Position:  
+ - Position: Back 
 
  - Contributions 
 
@@ -66,6 +66,13 @@
      - Front 
 
      - Back 
+       - 회원가입 & 가입 시 기존 회원 여부를 확인하는 API 구현
+       - 로그아웃 API 구현
+       - 회원탈퇴 API 구현
+       - 마이페이지 API 구현
+       - 회원정보수정 API 구현
+       - 해시함수를 활용한 비밀번호 암호화 함수 작성
+       - 회원 이메일로 비밀번호 변경 링크 보내기 API 구현 -> 미완성
 
 </div>
 </details>
