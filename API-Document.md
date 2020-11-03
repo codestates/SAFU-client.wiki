@@ -226,7 +226,7 @@ redirect('/');
 
 📥 Request
 ```
-githubId: this.githubId,
+githubId: githubId
 ```
 📤 Response
 - 200: OK
@@ -242,3 +242,76 @@ useremail
 'err'
 ```
 
+***
+
+### `POST` Find UserPw
+> 정상 요청이 온 거라면 users 테이블에서 useremail과 githubId에 해당하는 row의 password를 찾아서 useremail주소로 보내준 뒤, 응답을 한다. 
+
+`http://localhost:4000/users/login/findpw`
+
+📥 Request
+```
+ useremail: useremail,
+ githubId: githubId,
+```
+📤 Response
+- 200: OK
+```
+{ success: true }
+```
+- 400: Bad Request
+```
+'informations are not matched or have to sign up '
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
+
+
+### `GET` Read Mypage
+> 서버에서 세션을 확인해서 그에 맞는 회원의 users 테이블 정보와 그 회원이 작성한 reviews를 응답해준다. 
+
+`http://localhost:4000/users/read`
+
+📥 Request
+```
+```
+📤 Response
+- 200: OK
+```
+if(리뷰를 작성한 적이 있는 유저){
+{ [{id: 1, email: "jhjyj5414@naver.com", password: "qwerty12345", githubId: "Grace", createdAt: "2020-11-02T13:07:51.000Z", …}, 
+  [
+    {active: true
+      bootcamp_id: 1
+      bootcampname: {name: "Code States"}
+      comment: "진짜 백지부터 프로젝트를 진행 할 수 있는게 좋다. "
+      createdAt: "2020-11-03T00:33:20.000Z"
+      curriculum: "만족"
+      githublink: "https://github.com/Gracechung-sw"
+      id: 4
+      level: "어려움"
+      price: "100만원 이상"
+      recommend: "추천"
+      updatedAt: "2020-11-03T00:33:20.000Z"
+      useremail: {email: "jhjyj5414@naver.com"}},
+      {...}, {...}
+   ]
+}
+}
+else{
+ {id: 1, email: "jhjyj5414@naver.com", password: "qwerty12345", githubId: "Grace", createdAt: "2020-11-02T13:07:51.000Z", …}
+}
+
+```
+- 401: 
+```
+'unvalid name'
+```
+- 500: Internal Server Error
+```
+'err'
+```
