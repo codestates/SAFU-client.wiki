@@ -1,4 +1,4 @@
-- [프로젝트 소개](https://github.com/codestates/SAFU-client)
+- [프로젝트 소개](https://github.com/codestates/SAFU-client/wiki/Home/_edit)
 - 팀
    - [Worklog](https://github.com/codestates/SAFU-client/wiki/Worklog)
    - [Team Rule](https://github.com/codestates/SAFU-client/wiki/Team-Rules)
