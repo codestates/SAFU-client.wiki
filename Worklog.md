@@ -15,6 +15,7 @@
 
      - Basic 
         - 코드 리뷰
+        - Wiki 작성
         - server & client 통신확인 
      - Front 
         - client 기본 세팅, 라우팅 
@@ -41,6 +42,9 @@
  - Contributions 
 
      - Basic 
+       - 아이디어 기획
+       - 전체적인 앱 디자인 및 Figma 작업
+       - README 작성
 
      - Front 
 
