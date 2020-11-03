@@ -8,7 +8,7 @@
    - Wireframe
    - FlowChart
    - UI Design
-   - API Document
+   - [API Document](https://github.com/codestates/SAFU-client/wiki/API-Document)
    - Final App View
 - 레퍼런스
 
