@@ -67,7 +67,7 @@
 <summary>:bulb: 박혜인</summary>
 <div markdown="1">
 
-![GitHub message](https://img.shields.io/badge/position-front-green)
+![GitHub message](https://img.shields.io/badge/position-back-green)
  - Position: Back 
 
  - Contributions 
