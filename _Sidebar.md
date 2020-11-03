@@ -4,7 +4,7 @@
    - [Team Rule](https://github.com/codestates/SAFU-client/wiki/Team-Rules)
 - 기획
    - [Requirements](https://github.com/codestates/SAFU-client/wiki/Requirements)
-   - DB schema
+   - [DB schema](https://github.com/codestates/SAFU-client/wiki/DB-schema)
    - [Wireframe](https://github.com/codestates/SAFU-client/wiki/Wireframe)
    - FlowChart
    - [UI Design](https://github.com/codestates/SAFU-client/wiki/UI-Design)
