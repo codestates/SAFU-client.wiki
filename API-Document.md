@@ -116,26 +116,46 @@ users_id: 1
 📤 Response
 
 ***
+
+### `PUT` Edit Reviews
+> 
+
+`http://localhost:4000/reviews/edit`
+
+📥 Request 
+
+***
 ### `POST` Signup
 
 `http://localhost:4000/users/signup`
 
 📥 Request
 ```
-useremail: useremail,
-password: password,
-githubId: githubId,
+comment: comment,
+bootcampname: bootcampname,
+githublink: githublink,
+level: level,
+price: price,
+curriculum: curriculum,
+recommend: recommend,
+bootcampname_before: bootcampname_before,
 ```
 📤 Response
-- 201: Created
+- 200: OK
 ```
 {
-createdAt: "2020-11-03T03:01:39.973Z"
-email: "jhjyj54142@naver.com"
-githubId: "HJ"
-id: 2
-password: "12345qwerty"
-updatedAt: "2020-11-03T03:01:39.973Z"
+active: true
+bootcamp_id: 1
+comment: "gg"
+createdAt: "2020-11-03T02:48:03.144Z"
+curriculum: "불만족"
+githublink: "https://github.com/Gracechung-sw"
+id: 8
+level: "쉬움"
+price: "10만원 이하"
+recommend: "비추천"
+updatedAt: "2020-11-03T02:48:03.144Z"
+users_id: 1
 }
 ```
 - 500: Internal Server Error
@@ -144,6 +164,21 @@ updatedAt: "2020-11-03T03:01:39.973Z"
 ```
 
 ***
+### `DELETE` Delete Reviews
+> 
+
+`http://localhost:4000/reviews/delete`
+
+📥 Request 
+```
+```
+
+📤 Response
+```
+```
+
+***
+
 ### `POST` Check UserId
 > 
 
@@ -315,3 +350,20 @@ else{
 ```
 'err'
 ```
+
+***
+### `PUT` Edit UserInfo
+> 
+
+`http://localhost:4000/users/edit`
+
+📥 Request
+```
+useremail:useremail,
+password: password,
+githubId: githubId
+```
+📤 Response
+- 400: Bad Request
+```
+'you are currently not logined'
