@@ -60,7 +60,9 @@ else{
 
 ### `POST` Create Reviews
 > client에서 보내는 리뷰 내용을 reviews 테이블에 INSERT한다.
+
 `http://localhost:4000/reviews/create`
+
 📥 Request 
 - Form Data Parameters
 ```
@@ -103,7 +105,9 @@ users_id: 1
 
 ### `POST` Create Reviews
 > 
+
 `http://localhost:4000/reviews/delete`
+
 📥 Request
 - Body Parameter :  
 ```
@@ -113,7 +117,9 @@ users_id: 1
 
 ***
 ### `POST` Signup
+
 `http://localhost:4000/users/signup`
+
 📥 Request
 ```
 useremail: useremail,
@@ -140,7 +146,9 @@ updatedAt: "2020-11-03T03:01:39.973Z"
 ***
 ### `POST` Check UserId
 > 
+
 `http://localhost:4000/users/signup/checkId`
+
 📥 Request
 ```
 useremail: e.target.value,
@@ -163,5 +171,31 @@ useremail: e.target.value,
 ```
 'err'
 ```
+***
+### `POST` Login
+>
+
+`http://localhost:4000/users/login`
+
+📥 Request
+```
+useremail: useremail
+password: password
+```
+📤 Response
+- 200: OK
+```
+{ id: 5 }
+```
+- 401: Unauthorized
+```
+'unvalid user'
+```
+- 500: Internal Server Error
+```
+'err'
+```
+
+***
 
 
