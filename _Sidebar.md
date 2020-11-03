@@ -10,5 +10,5 @@
    - [UI Design](https://github.com/codestates/SAFU-client/wiki/UI-Design)
    - [API Document](https://github.com/codestates/SAFU-client/wiki/API-Document)
    - Final App View
-- 레퍼런스
+- [레퍼런스](https://github.com/codestates/SAFU-client/wiki/Reference)
 
