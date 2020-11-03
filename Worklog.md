@@ -14,9 +14,9 @@
  - Contributions 
 
      - Basic 
-        - 코드 리뷰
-        - Wiki 작성
-        - server & client 통신확인 
+        - server & client 코드 리뷰
+        - server & client 통신 확인 및 코드 수정
+        - Wiki 작성 
      - Front 
         - client 기본 세팅, 라우팅 
         - 회원가입 컴포넌트 구현
@@ -24,7 +24,8 @@
         - 아이디, 비밀번호 찾기 컴포넌트 구현
         - 마이페이지 컴포넌트 구현
         - 개인정보 수정 컴포넌트 구현
-        - 메뉴 체크박스 구현
+        - 메뉴 체크박스 기능 구현
+        - 카드 수정 기능 구현
     - Back
         - 소셜 로그인 베타 구현
         - GET Mypage 보충 구현
