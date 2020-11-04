@@ -15,4 +15,6 @@
 |React-Hook|https://ko.reactjs.org/docs/hooks-intro.html|
 |Nodemailer|https://community.nodemailer.com/|
 |SocialLogin|https://devhaks.github.io/2019/05/31/oauth2/|
+|해시함수|https://www.zerocho.com/category/NodeJS/post/593a487c2ed1da0018cff95d|
+|Sequelize|https://sequelize.org/master/manual/model-querying-basics.html|
 
