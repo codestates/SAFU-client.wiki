@@ -27,9 +27,10 @@
         - 메뉴 체크박스 기능 구현
         - 카드 수정, 삭제 기능 구현
     - Back
-        - 소셜 로그인 베타 구현
-        - GET Mypage 보충 구현
-        - POST Reviews 구현
+        - 소셜 로그인 API 베타 구현
+        - GET Mypage API 보충 구현
+        - POST Reviews API 구현
+        - 해시함수를 활용한 비밀번호 암호화 기능 적용
 
 </div>
 </details>
