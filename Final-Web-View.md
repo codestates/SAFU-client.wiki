@@ -62,4 +62,15 @@
 </div>
 </details>
 
+<details>
+<summary> 8️⃣ 소셜로그인 &#10145; 아이디찾기 불가</summary>
+<div markdown="1">
+
+![소셜로그인 &#10145; 아이디찾기 불가](https://github.com/codestates/SAFU-client/blob/Dev/imgs/FinalWebView/%EC%86%8C%EC%85%9C%EB%A1%9C%EA%B7%B8%EC%9D%B8%20%EC%95%84%EC%9D%B4%EB%94%94%EC%B0%BE%EA%B8%B0%EB%B6%88%EA%B0%80.gif
+)
+
+</div>
+</details>
+
+
 
