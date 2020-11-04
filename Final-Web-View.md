@@ -72,5 +72,17 @@
 </div>
 </details>
 
+</div>
+</details>
+
+<details>
+<summary> 9️⃣ 소셜로그인 &#10145; 개인정보수정 불가</summary>
+<div markdown="1">
+
+![소셜로그인 &#10145; 개인정보수정 불가](https://github.com/codestates/SAFU-client/blob/Dev/imgs/FinalWebView/%EC%8A%A4%ED%81%AC%EB%A6%B0%EC%83%B7%202020-11-04%20%EC%98%A4%ED%9B%84%207.12.35.png)
+
+</div>
+</details>
+
 
 
