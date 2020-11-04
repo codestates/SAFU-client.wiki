@@ -17,4 +17,15 @@
 |SocialLogin|https://devhaks.github.io/2019/05/31/oauth2/|
 |해시함수|https://www.zerocho.com/category/NodeJS/post/593a487c2ed1da0018cff95d|
 |Sequelize|https://sequelize.org/master/manual/model-querying-basics.html|
+|Sequelize|https://jeonghwan-kim.github.io/sequelize-migration/|
+|Migration-Foreignkey|https://h5bak.tistory.com/125|
+|Node 서버 실행 에러|https://velog.io/@hyunju-song/Node.js-%EC%97%90%EB%9F%AClisten-EADDRINUSE-%ED%95%B4%EA%B2%B0%ED%95%98%EA%B8%B0|
+|EC2->RDS 배포 후 연동에러|https://ndb796.tistory.com/226|
+|CORS|https://velog.io/@cush_wa/React%EC%97%90%EC%84%9C-CORS%EC%97%90%EB%9F%AC-%EC%82%BD%EC%A7%88-%EC%9D%B4%EC%95%BC%EA%B8%B0|
+|NodeMailer|https://community.nodemailer.com/|
+|auth|https://devhaks.github.io/2019/05/31/oauth2/|
+|foreign key|https://sequelize.org/master/manual/advanced-many-to-many.html|
+|foreign key|https://velog.io/@cadenzah/sequelize-document-4|
+
+
 
