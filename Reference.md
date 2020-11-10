@@ -26,6 +26,6 @@
 |auth|https://devhaks.github.io/2019/05/31/oauth2/|
 |foreign key|https://sequelize.org/master/manual/advanced-many-to-many.html|
 |foreign key|https://velog.io/@cadenzah/sequelize-document-4|
-
+|IAM|https://react-etc.vlpt.us/08.deploy-s3.html|
 
 
